@@ -1,2 +1,2 @@
-# TarkBot-Contral
-TarkBot-Contral
+# TarkBot-Control
+TarkBot-Control
